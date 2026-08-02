@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "worldwonders:el_castillo",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 96,
+    "spread": 1,
+    "preferred_biomes": "#worldwonders:el_castillo_preferred",
+    "salt": 1,
+    "count": 16
+  }
+}
